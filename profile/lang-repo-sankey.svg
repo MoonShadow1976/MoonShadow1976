@@ -2,32 +2,32 @@
 <style>.title{font:600 16px "Segoe UI",Ubuntu,sans-serif;fill:#2f80ed;}.sub{font:400 12px "Segoe UI",Ubuntu,sans-serif;fill:#6e7781;}.label{font:400 11px "Segoe UI",Ubuntu,sans-serif;fill:#434d58;}.legend-label{font:400 14px "Segoe UI",Ubuntu,sans-serif;fill:#434d58;}.tick{font:400 10px "Segoe UI",Ubuntu,sans-serif;fill:#8b949e;}.axis{stroke:#e4e2e2;stroke-width:1px;}.grid{stroke:#f0f0f0;stroke-width:1px;}</style>
 <rect width="1600" height="680" fill="#ffffff"/>
 <text x="800.0" y="28" text-anchor="middle" class="title">语言 → 项目 流向分析</text>
-<path d="M60.0,486.4 C800.0,486.4 800.0,524.7 1540.0,524.7 L1540.0,536.7 C800.0,536.7 800.0,487.0 60.0,487.0 Z" fill="#DEA584" fill-opacity="0.60" stroke="#DEA584" stroke-width="0.3"/>
-<path d="M60.0,510.0 C800.0,510.0 800.0,445.3 1540.0,445.3 L1540.0,446.1 C800.0,446.1 800.0,510.9 60.0,510.9 Z" fill="#E34C26" fill-opacity="0.60" stroke="#E34C26" stroke-width="0.3"/>
-<path d="M60.0,330.3 C800.0,330.3 800.0,506.6 1540.0,506.6 L1540.0,518.7 C800.0,518.7 800.0,336.3 60.0,336.3 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
-<path d="M60.0,503.5 C800.0,503.5 800.0,488.6 1540.0,488.6 L1540.0,500.6 C800.0,500.6 800.0,510.0 60.0,510.0 Z" fill="#E34C26" fill-opacity="0.60" stroke="#E34C26" stroke-width="0.3"/>
-<path d="M60.0,493.0 C800.0,493.0 800.0,234.8 1540.0,234.8 L1540.0,244.3 C800.0,244.3 800.0,503.5 60.0,503.5 Z" fill="#E34C26" fill-opacity="0.60" stroke="#E34C26" stroke-width="0.3"/>
-<path d="M60.0,317.2 C800.0,317.2 800.0,470.5 1540.0,470.5 L1540.0,482.6 C800.0,482.6 800.0,330.3 60.0,330.3 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
-<path d="M60.0,472.7 C800.0,472.7 800.0,452.1 1540.0,452.1 L1540.0,464.5 C800.0,464.5 800.0,486.4 60.0,486.4 Z" fill="#DEA584" fill-opacity="0.60" stroke="#DEA584" stroke-width="0.3"/>
-<path d="M60.0,516.9 C800.0,516.9 800.0,344.8 1540.0,344.8 L1540.0,357.6 C800.0,357.6 800.0,531.2 60.0,531.2 Z" fill="#F1E05A" fill-opacity="0.60" stroke="#F1E05A" stroke-width="0.3"/>
-<path d="M60.0,452.7 C800.0,452.7 800.0,427.3 1540.0,427.3 L1540.0,445.3 C800.0,445.3 800.0,472.7 60.0,472.7 Z" fill="#DEA584" fill-opacity="0.60" stroke="#DEA584" stroke-width="0.3"/>
-<path d="M60.0,253.4 C800.0,253.4 800.0,363.6 1540.0,363.6 L1540.0,421.3 C800.0,421.3 800.0,317.2 60.0,317.2 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
-<path d="M60.0,342.3 C800.0,342.3 800.0,250.3 1540.0,250.3 L1540.0,344.8 C800.0,344.8 800.0,446.7 60.0,446.7 Z" fill="#3178C6" fill-opacity="0.60" stroke="#3178C6" stroke-width="0.3"/>
-<path d="M60.0,60.0 C800.0,60.0 800.0,60.0 1540.0,60.0 L1540.0,234.8 C800.0,234.8 800.0,253.4 60.0,253.4 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
-<rect x="40" y="60.0" width="20" height="276.3" fill="#3572A5" rx="2"/>
-<rect x="40" y="342.3" width="20" height="104.4" fill="#3178C6" rx="2"/>
-<rect x="40" y="452.7" width="20" height="34.3" fill="#DEA584" rx="2"/>
-<rect x="40" y="493.0" width="20" height="18.0" fill="#E34C26" rx="2"/>
-<rect x="40" y="516.9" width="20" height="14.2" fill="#F1E05A" rx="2"/>
-<rect x="1540" y="60.0" width="20" height="184.3" fill="#2f80ed" rx="2"/>
-<rect x="1540" y="250.3" width="20" height="107.3" fill="#eb5757" rx="2"/>
-<rect x="1540" y="363.6" width="20" height="57.7" fill="#f2994a" rx="2"/>
-<rect x="1540" y="427.3" width="20" height="18.9" fill="#56ccf2" rx="2"/>
-<rect x="1540" y="452.1" width="20" height="12.4" fill="#bb6bd9" rx="2"/>
-<rect x="1540" y="470.5" width="20" height="12.0" fill="#27ae60" rx="2"/>
-<rect x="1540" y="488.6" width="20" height="12.0" fill="#e91e63" rx="2"/>
-<rect x="1540" y="506.6" width="20" height="12.0" fill="#00bcd4" rx="2"/>
-<rect x="1540" y="524.7" width="20" height="12.0" fill="#ff5722" rx="2"/>
+<path d="M60.0,510.1 C800.0,510.1 800.0,443.1 1540.0,443.1 L1540.0,443.9 C800.0,443.9 800.0,511.0 60.0,511.0 Z" fill="#E34C26" fill-opacity="0.60" stroke="#E34C26" stroke-width="0.3"/>
+<path d="M60.0,485.4 C800.0,485.4 800.0,524.6 1540.0,524.6 L1540.0,536.6 C800.0,536.6 800.0,487.2 60.0,487.2 Z" fill="#DEA584" fill-opacity="0.60" stroke="#DEA584" stroke-width="0.3"/>
+<path d="M60.0,328.0 C800.0,328.0 800.0,506.5 1540.0,506.5 L1540.0,518.6 C800.0,518.6 800.0,333.9 60.0,333.9 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
+<path d="M60.0,503.6 C800.0,503.6 800.0,488.4 1540.0,488.4 L1540.0,500.5 C800.0,500.5 800.0,510.1 60.0,510.1 Z" fill="#E34C26" fill-opacity="0.60" stroke="#E34C26" stroke-width="0.3"/>
+<path d="M60.0,493.2 C800.0,493.2 800.0,233.5 1540.0,233.5 L1540.0,242.9 C800.0,242.9 800.0,503.6 60.0,503.6 Z" fill="#E34C26" fill-opacity="0.60" stroke="#E34C26" stroke-width="0.3"/>
+<path d="M60.0,314.9 C800.0,314.9 800.0,470.4 1540.0,470.4 L1540.0,482.4 C800.0,482.4 800.0,328.0 60.0,328.0 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
+<path d="M60.0,517.0 C800.0,517.0 800.0,342.9 1540.0,342.9 L1540.0,355.7 C800.0,355.7 800.0,531.2 60.0,531.2 Z" fill="#F1E05A" fill-opacity="0.60" stroke="#F1E05A" stroke-width="0.3"/>
+<path d="M60.0,469.5 C800.0,469.5 800.0,449.9 1540.0,449.9 L1540.0,464.4 C800.0,464.4 800.0,485.4 60.0,485.4 Z" fill="#DEA584" fill-opacity="0.60" stroke="#DEA584" stroke-width="0.3"/>
+<path d="M60.0,449.6 C800.0,449.6 800.0,425.1 1540.0,425.1 L1540.0,443.1 C800.0,443.1 800.0,469.5 60.0,469.5 Z" fill="#DEA584" fill-opacity="0.60" stroke="#DEA584" stroke-width="0.3"/>
+<path d="M60.0,251.6 C800.0,251.6 800.0,361.7 1540.0,361.7 L1540.0,419.1 C800.0,419.1 800.0,314.9 60.0,314.9 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
+<path d="M60.0,339.9 C800.0,339.9 800.0,248.9 1540.0,248.9 L1540.0,342.9 C800.0,342.9 800.0,443.6 60.0,443.6 Z" fill="#3178C6" fill-opacity="0.60" stroke="#3178C6" stroke-width="0.3"/>
+<path d="M60.0,60.0 C800.0,60.0 800.0,60.0 1540.0,60.0 L1540.0,233.5 C800.0,233.5 800.0,251.6 60.0,251.6 Z" fill="#3572A5" fill-opacity="0.60" stroke="#3572A5" stroke-width="0.3"/>
+<rect x="40" y="60.0" width="20" height="273.9" fill="#3572A5" rx="2"/>
+<rect x="40" y="339.9" width="20" height="103.7" fill="#3178C6" rx="2"/>
+<rect x="40" y="449.6" width="20" height="37.6" fill="#DEA584" rx="2"/>
+<rect x="40" y="493.2" width="20" height="17.8" fill="#E34C26" rx="2"/>
+<rect x="40" y="517.0" width="20" height="14.1" fill="#F1E05A" rx="2"/>
+<rect x="1540" y="60.0" width="20" height="182.9" fill="#2f80ed" rx="2"/>
+<rect x="1540" y="248.9" width="20" height="106.8" fill="#eb5757" rx="2"/>
+<rect x="1540" y="361.7" width="20" height="57.4" fill="#f2994a" rx="2"/>
+<rect x="1540" y="425.1" width="20" height="18.8" fill="#56ccf2" rx="2"/>
+<rect x="1540" y="449.9" width="20" height="14.5" fill="#bb6bd9" rx="2"/>
+<rect x="1540" y="470.4" width="20" height="12.1" fill="#27ae60" rx="2"/>
+<rect x="1540" y="488.4" width="20" height="12.1" fill="#e91e63" rx="2"/>
+<rect x="1540" y="506.5" width="20" height="12.1" fill="#00bcd4" rx="2"/>
+<rect x="1540" y="524.6" width="20" height="12.1" fill="#ff5722" rx="2"/>
 <text x="800.0" y="560" text-anchor="middle" class="sub">语言</text>
 <rect x="591.0" y="574.0" width="14" height="14" fill="#3572A5" rx="2"/><text x="611.0" y="586.0" class="legend-label" text-anchor="start">Python</text>
 <rect x="671.0" y="574.0" width="14" height="14" fill="#3178C6" rx="2"/><text x="691.0" y="586.0" class="legend-label" text-anchor="start">TypeScript</text>
